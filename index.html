@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Acontrol · Annexe 8</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/xlsx.js"></script>
+  <script defer src="assets/model.js"></script>
+  <script defer src="assets/demo.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="identity" href="#acontrol" aria-label="Acontrol">
+      <span class="mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span><strong>Acontrol</strong><small data-i18n="identity">Référentiel des contrôles</small></span>
+    </a>
+    <div class="header-actions">
+      <label class="year-label" for="year" data-i18n="year">Année</label>
+      <select id="year" aria-label="Année"></select>
+      <div class="language" aria-label="Langue"><button id="fr" class="active" type="button">FR</button><button id="de" type="button">DE</button></div>
+    </div>
+  </header>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="side-title" data-i18n="navigation">CONSULTATION</div>
+      <nav aria-label="Navigation">
+        <a href="#acontrol" data-view="acontrol" class="nav-link active"><span class="nav-icon">▤</span><span data-i18n="navAC">Recherche Acontrol</span></a>
+        <a href="#annexe" data-view="annexe" class="nav-link"><span class="nav-icon">▥</span><span data-i18n="navA8">Recherche Annexe 8</span></a>
+        <a href="#compare" data-view="compare" class="nav-link"><span class="nav-icon">↔</span><span data-i18n="navDiff">Évolution annuelle</span></a>
+      </nav>
+      <div class="side-title manage-title" data-i18n="management">MAINTENANCE</div>
+      <nav><a href="#data" data-view="data" class="nav-link"><span class="nav-icon">▣</span><span data-i18n="navData">Données & fichiers</span></a></nav>
+      <div class="sidebar-foot"><span class="dot"></span><span data-i18n="local">Application sans serveur</span></div>
+    </aside>
+    <main id="main">
+      <div id="banner" class="notice demo" role="status" hidden></div>
+      <div id="messages" role="status" aria-live="polite"></div>
+      <div id="content" tabindex="-1"></div>
+      <footer><span>SCA VS · OPDir</span><span data-i18n="footer">Référentiel Acontrol et Annexe 8</span><a href="mailto:marie.zufferey@admin.vs.ch" data-i18n="contact">Signaler une erreur</a></footer>
+    </main>
+  </div>
+  <noscript>Cette application nécessite JavaScript. / Diese Anwendung benötigt JavaScript.</noscript>
+</body></html>
