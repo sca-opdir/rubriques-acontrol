@@ -1,0 +1,21 @@
+{
+  "years": [
+    {
+      "year": 2024,
+      "file": "data/acontrol_2024.xlsx"
+    },
+    {
+      "year": 2025,
+      "file": "data/acontrol_2025.xlsx"
+    },
+    {
+      "year": 2026,
+      "file": "data/acontrol_2026.xlsx"
+    },
+    {
+      "year": 2027,
+      "file": "data/acontrol_2027.xlsx"
+    }
+  ],
+  "comparisons": []
+}
